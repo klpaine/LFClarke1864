@@ -28,17 +28,17 @@
 # shorter version here, and using the long version as the title of your 
 # homepage (the "title:" in the frontmatter/metadata of index.md).
 
-title: Recovery Hub Digital Edition Template
+title: Lilian Freeman Clarke's 1864 Pocket Diary
 
 #############
-# Site URL #
+# "https://klpaine.github.io/" #
 #############
 # baseurl matches your repository name
 # url for Recovery Hub projects is "https://recoveryhub.github.io/"
 # for non-Recovery Hub projects, check your GitHub Pages URL
 
-baseurl: "/edition_template"
-url: "https://recoveryhub.github.io/"
+baseurl: "/LFClarke1864"
+url: "https://klpaine.github.io/"
 
 
 
@@ -50,9 +50,9 @@ url: "https://recoveryhub.github.io/"
 # you can do so using the Markdown file index.md.
 
 description: >- 
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear on your home page, in your document 
-  head meta for Google search results, and in your RSS feed.xml site description.
+  This is a critical edition of 19th-century reformer, artist, and minister Lilian Freeman Clarke's 1864 pocket diary.
+  
+
 
 
 ####################
@@ -107,7 +107,7 @@ banner_size: "half" # change to "full" if you want a full-width image
 # If you decide to set a default here, you can still override it on individual 
 # items by filling in "file_edited_by:" in the item's frontmatter/metadata.
 
-editor: Editor(s) names here
+editor: Kirsten L. Paine
 
 
 
@@ -120,14 +120,14 @@ editor: Editor(s) names here
 # appear on the site, remove the '#" from the beginning of the line.
 
 author:
-  name: Your name(s)
-  email: contact-email@example.com
-  institution: Your institution(s) or organization(s)
+  name: Kirsten L. Paine
+  email: klp78@pitt.edu
+  institution: University of Pittsburgh
 
 #privacy_notice: https://www.example.com/your-privacy-notice-url
 
 #twitter_username: YourUsername
-github_username:  YourUsername
+github_username:  klpaine
 #dribbble_username: YourUsername
 facebook_username: YourUsername
 #flickr_username: YourUsername
